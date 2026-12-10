@@ -1,0 +1,8 @@
+# Runtime for the GPT layer. The arm driver still needs the Seeed B601 LeRobot extra.
+openai>=1.0
+numpy==2.2.6
+scipy==1.17.1
+opencv-python-headless==4.12.0.88
+lerobot==0.4.4
+lerobot-robot-seeed-b601==1.0.5
+motorbridge==0.5.6
